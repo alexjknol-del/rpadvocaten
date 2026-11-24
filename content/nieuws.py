@@ -155,4 +155,26 @@ NIEUWS = [
 <p>Vastleggen wanneer een brief of besluit is gedagtekend, en van daaruit terugrekenen. Schriftelijk protesteren zodra een gebrek of tekortkoming zichtbaar wordt, ook als daarna nog wordt overlegd. En bij twijfel over de route: eerst nagaan welke termijn loopt, en pas daarna over de inhoud beginnen.</p>""")
  ]
 },
+{
+ "slug":"jeugdstrafrecht-regels-en-toepassingen",
+ "datum":"2026-11-24",
+ "titel":"Specifieke regels en toepassingen in het jeugdstrafrecht",
+ "samenvatting":"Het jeugdstrafrecht is een apart onderdeel van het strafrecht dat speciaal is bedoeld voor jongeren van 12 tot 18 jaar. Het doel is niet alleen om straf te geven, maar vooral om jongeren te begeleiden en te helpen bij het maken van betere keuzes in de toekomst.",
+ "meta":"Het jeugdstrafrecht geldt voor jongeren van 12 tot 18 jaar en richt zich op begeleiding en opvoeding. De belangrijkste kenmerken en hoe ze in de praktijk werken.",
+ "rechtsgebieden":["strafrecht"],
+ "secties":[
+  ("Waarom aparte regels voor jongeren?", """
+<p>Jongeren zijn nog volop in ontwikkeling, zowel mentaal als emotioneel. Daarom kijkt het jeugdstrafrecht niet alleen naar de daad, maar ook naar de omstandigheden en de persoonlijke situatie van de jongere. Het systeem wil voorkomen dat jongeren vroegtijdig in een negatieve spiraal terechtkomen. In plaats van zware straffen ligt de focus vaak op begeleiding, opvoeding en resocialisatie.</p>"""),
+  ("Belangrijke kenmerken van het jeugdstrafrecht", """
+<ul>
+<li>De rechter kan maatwerkstraffen opleggen die passen bij de leeftijd en situatie van de jongere.</li>
+<li>Er wordt vaak gewerkt met jeugdhulpverlening en andere ondersteunende instanties.</li>
+<li>De privacy van de jongere wordt extra beschermd, bijvoorbeeld door gesloten zittingen.</li>
+<li>Er is een speciale jeugdrechter die ervaring heeft met zaken rondom jongeren.</li>
+</ul>"""),
+  ("Toepassingen in de praktijk", """
+<p>In de praktijk betekent dit dat jongeren die in aanraking komen met justitie vaak eerst een waarschuwing of een taakstraf krijgen. Pas bij ernstigere of herhaalde delicten kan de rechter zwaardere maatregelen nemen, zoals een plaatsing in een jeugdinrichting. Ook wordt er veel aandacht besteed aan het voorkomen van recidive door middel van begeleidingstrajecten.</p>
+<p>Voor wie meer wil weten over hoe deze regels precies worden toegepast, zijn er gespecialiseerde advocaten die zich richten op <a href="https://www.ambtadvocaten.nl/jeugdstrafrecht/">jeugdstrafrecht cases</a>. Zij kunnen jongeren en hun ouders adviseren en bijstaan in het hele proces.</p>""")
+ ]
+},
 ]
