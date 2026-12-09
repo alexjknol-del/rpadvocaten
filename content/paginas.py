@@ -13,7 +13,9 @@ PAGINAS = [
   ("Rechtspraak.nl", """
 <p>Rechtspraak.nl publiceert uitspraken en legt per instantie uit hoe een procedure verloopt. <a href="https://www.rechtspraak.nl" rel="noopener" target="_blank">Rechtspraak.nl</a></p>"""),
   ("Het Juridisch Loket", """
-<p>Het Juridisch Loket geeft kosteloos eerste juridische informatie aan particulieren. <a href="https://www.juridischloket.nl" rel="noopener" target="_blank">Het Juridisch Loket</a></p>""")
+<p>Het Juridisch Loket geeft kosteloos eerste juridische informatie aan particulieren. <a href="https://www.juridischloket.nl" rel="noopener" target="_blank">Het Juridisch Loket</a></p>"""),
+  ("Advocaat van Wegen", """
+<p>Advocaat van Wegen behandelt arbeidsrechtzaken, onder meer in de regio Arnhem. <a href="https://advocaat-vanwegen.nl/arbeidsrecht-advocaat-arnhem/" rel="noopener" target="_blank">Arbeidsrecht advocaat Arnhem</a></p>""")
  ]
 },
 {
